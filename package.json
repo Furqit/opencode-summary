@@ -1,0 +1,28 @@
+{
+  "name": "opencode-summary",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Shows a one-line summary of the agent's work in the OpenCode sidebar.",
+  "exports": {
+    "./tui": "./tui.tsx"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.4.3",
+    "@opencode/theme": "2.4.3",
+    "@opentui/core": "0.9.10",
+    "@opentui/solid": "0.9.10",
+    "solid-js": "1.9.20",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "*",
+    "@opentui/core": "*",
+    "@opentui/solid": "*",
+    "solid-js": ">=1.9.0"
+  }
+}
